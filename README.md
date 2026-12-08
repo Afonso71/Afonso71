@@ -1,5 +1,5 @@
 <h1 align="center">Olá 👋, eu sou o Afonso de Menezes</h1>
-<h3 align="center">Desenvolvedor Front-End | React, Angular e TypeScript</h3>
+<h3 align="center">Desenvolvedor Full-Stack | React, Angular, Java e Spring Boot</h3>
 
 <p align="left"> 
   <a href="https://www.linkedin.com/in/afonsomenezesneto/" target="blank">
@@ -11,15 +11,15 @@
 
 - 🎓 Estudante de Engenharia de Software na UCSal (2023–2027), Salvador/BA
 
-- 💼 Residência em Software concluída no CEPEDI (2024–2025): front-end com React e Angular, UI/UX e vivência em uma startup com metodologias ágeis
+- 💼 Residência em Software concluída no CEPEDI (2024–2025): front-end com React e Angular, UI/UX e vivência em uma startup com metodologias ágeis; TCC com backend em Java/Spring Boot e RAG
 
-- 🔭 Buscando estágio ou emprego em tecnologia — desenvolvimento, suporte técnico, QA ou TI — em Salvador ou remoto
+- 🔭 Buscando estágio ou emprego em tecnologia — desenvolvimento full-stack/front-end/back-end, suporte técnico, QA ou TI — em Salvador ou remoto
 
-- 🌱 Aprofundando TypeScript, React e boas práticas de UI/UX
+- 🌱 Aprofundando TypeScript, React, Java/Spring Boot e boas práticas de UI/UX
 
 > Os projetos da residência e da startup são privados, por isso não estão listados aqui. Os repositórios públicos abaixo são projetos acadêmicos.
 
-- 💬 Me pergunte sobre **React, Angular, JavaScript e Desenvolvimento Front-End**
+- 💬 Me pergunte sobre **React, Angular, Java, Spring Boot e Desenvolvimento Full-Stack**
 
 - 📫 Como me encontrar: **afonso.menezesan@gmail.com**
 
@@ -36,6 +36,7 @@
   <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="tailwind"/> </a>
   <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python"/> </a>
   <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="java"/> </a>
+  <a href="https://spring.io/projects/spring-boot" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="spring-boot"/> </a>
   <a href="https://learn.microsoft.com/dotnet/csharp/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="csharp"/> </a>
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="mysql"/> </a>
   <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="postgresql"/> </a>
